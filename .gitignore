@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Configuración local (ruta del SDK de tu PC)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Ficheros generados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Claves de firma (nunca al repositorio)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
