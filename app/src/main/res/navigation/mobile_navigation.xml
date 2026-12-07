@@ -3,29 +3,29 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/mobile_navigation"
-    app:startDestination="@+id/nav_transform">
+    app:startDestination="@+id/nav_vida">
 
     <fragment
-        android:id="@+id/nav_transform"
+        android:id="@+id/nav_vida"
         android:name="es.studium.gaudiapp.ui.transform.TransformFragment"
-        android:label="@string/menu_transform"
+        android:label="@string/menu_vida"
         tools:layout="@layout/fragment_transform" />
 
     <fragment
-        android:id="@+id/nav_reflow"
+        android:id="@+id/nav_sagrada_familia"
         android:name="es.studium.gaudiapp.ui.reflow.ReflowFragment"
-        android:label="@string/menu_reflow"
+        android:label="@string/menu_sagrada_familia"
         tools:layout="@layout/fragment_reflow" />
 
     <fragment
-        android:id="@+id/nav_slideshow"
+        android:id="@+id/nav_otras_obras"
         android:name="es.studium.gaudiapp.ui.slideshow.SlideshowFragment"
-        android:label="@string/menu_slideshow"
+        android:label="@string/menu_otras_obras"
         tools:layout="@layout/fragment_slideshow" />
 
     <fragment
-        android:id="@+id/nav_settings"
+        android:id="@+id/nav_legado"
         android:name="es.studium.gaudiapp.ui.settings.SettingsFragment"
-        android:label="@string/menu_settings"
+        android:label="@string/menu_legado"
         tools:layout="@layout/fragment_settings" />
 </navigation>
