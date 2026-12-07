@@ -3,6 +3,7 @@ package es.studium.gaudiapp;
 import android.os.Bundle;
 import android.view.MenuItem;
 import android.view.Menu;
+import android.widget.Toast;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.snackbar.Snackbar;
@@ -51,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
         BottomNavigationView bottomNavigationView = binding.appBarMain.contentMain.bottomNavView;
         if (bottomNavigationView != null) {
             mAppBarConfiguration = new AppBarConfiguration.Builder(
-                    R.id.nav_vida, R.id.nav_sagrada_familia, R.id.nav_otras_obras)
+                    R.id.nav_vida, R.id.nav_sagrada_familia, R.id.nav_otras_obras, R.id.nav_legado)
                     .build();
             NavigationUI.setupActionBarWithNavController(this, navController, mAppBarConfiguration);
             NavigationUI.setupWithNavController(bottomNavigationView, navController);
@@ -61,22 +62,19 @@ public class MainActivity extends AppCompatActivity {
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         boolean result = super.onCreateOptionsMenu(menu);
-        // Using findViewById because NavigationView exists in different layout files
-        // between w600dp and w1240dp
-        NavigationView navView = findViewById(R.id.nav_view);
-        if (navView == null) {
-            // The navigation drawer already has the items including the items in the overflow menu
-            // We only inflate the overflow menu if the navigation drawer isn't visible
-            getMenuInflater().inflate(R.menu.overflow, menu);
-        }
+
+        getMenuInflater().inflate(R.menu.overflow, menu);
         return result;
     }
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        if (item.getItemId() == R.id.nav_legado) {
-            NavController navController = Navigation.findNavController(this, R.id.nav_host_fragment_content_main);
-            navController.navigate(R.id.nav_legado);
+        if (item.getItemId() == R.id.opcion_alta) {
+            Toast.makeText(this, R.string.mensaje_alta, Toast.LENGTH_SHORT).show();
+        } else if (item.getItemId() == R.id.opcion_baja) {
+            Toast.makeText(this, R.string.mensaje_baja, Toast.LENGTH_SHORT).show();
+        } else if (item.getItemId() == R.id.opcion_modificacion) {
+            Toast.makeText(this, R.string.mensaje_modificacion, Toast.LENGTH_SHORT).show();
         }
         return super.onOptionsItemSelected(item);
     }
