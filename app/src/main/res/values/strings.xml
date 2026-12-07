@@ -23,6 +23,5 @@
     <string name="mensaje_baja">Has elegido Baja</string>
     <string name="mensaje_modificacion">Has elegido Modificación</string>
 
-    <string name="fab_content_description">Represents a view to invoke an action</string>
     <string name="image_view_item_transform_content_description">Represents an image view in the item</string>
 </resources>
