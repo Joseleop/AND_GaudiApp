@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Contenedor de cada sección: margen interior común -->
+    <style name="ContenedorSeccion">
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!-- Imagen vectorial de cada sección -->
+    <style name="ImagenSeccion">
+        <item name="android:layout_width">120dp</item>
+        <item name="android:layout_height">120dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Texto de cada sección: justificado y fácil de leer -->
+    <style name="TextoSeccion">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:justificationMode">inter_word</item>
+    </style>
+</resources>

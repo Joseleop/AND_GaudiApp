@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizontal o tablet (ancho de 600dp o más): imagen fija a la izquierda y texto con scroll a la derecha -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/ContenedorSeccion"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".ui.reflow.ReflowFragment">
+
+    <ImageView
+        android:id="@+id/imagen"
+        style="@style/ImagenSeccion"
+        android:layout_gravity="center_vertical"
+        android:layout_marginEnd="24dp"
+        android:contentDescription="@string/descripcion_imagen_sagrada_familia"
+        android:src="@drawable/ic_sagrada_familia" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/texto"
+            style="@style/TextoSeccion"
+            android:text="@string/texto_sagrada_familia" />
+    </ScrollView>
+</LinearLayout>
