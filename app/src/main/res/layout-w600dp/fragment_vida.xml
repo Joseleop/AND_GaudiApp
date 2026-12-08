@@ -17,6 +17,7 @@
         android:src="@drawable/ic_vida" />
 
     <ScrollView
+        android:id="@+id/desplazamiento_seccion"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1">

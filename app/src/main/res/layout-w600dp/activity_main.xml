@@ -8,7 +8,7 @@ across the layout configurations
     android:id="@+id/activity_container"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_img_land">
+    android:background="@drawable/bg_img">
 
     <androidx.drawerlayout.widget.DrawerLayout
         android:id="@+id/cajon_menu_lateral"
