@@ -6,15 +6,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="horizontal"
-    tools:context=".ui.transform.TransformFragment">
+    tools:context=".ui.sagradafamilia.SagradaFamiliaFragment">
 
     <ImageView
         android:id="@+id/imagen"
         style="@style/ImagenSeccion"
         android:layout_gravity="center_vertical"
         android:layout_marginEnd="24dp"
-        android:contentDescription="@string/descripcion_imagen_vida"
-        android:src="@drawable/ic_vida" />
+        android:contentDescription="@string/descripcion_imagen_sagrada_familia"
+        android:src="@drawable/ic_sagrada_familia" />
 
     <ScrollView
         android:layout_width="0dp"
@@ -24,6 +24,6 @@
         <TextView
             android:id="@+id/texto"
             style="@style/TextoSeccion"
-            android:text="@string/texto_vida" />
+            android:text="@string/texto_sagrada_familia" />
     </ScrollView>
 </LinearLayout>

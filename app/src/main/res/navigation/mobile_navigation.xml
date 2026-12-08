@@ -7,25 +7,25 @@
 
     <fragment
         android:id="@+id/nav_vida"
-        android:name="es.studium.gaudiapp.ui.transform.TransformFragment"
+        android:name="es.studium.gaudiapp.ui.vida.VidaFragment"
         android:label="@string/menu_vida"
-        tools:layout="@layout/fragment_transform" />
+        tools:layout="@layout/fragment_vida" />
 
     <fragment
         android:id="@+id/nav_sagrada_familia"
-        android:name="es.studium.gaudiapp.ui.reflow.ReflowFragment"
+        android:name="es.studium.gaudiapp.ui.sagradafamilia.SagradaFamiliaFragment"
         android:label="@string/menu_sagrada_familia"
-        tools:layout="@layout/fragment_reflow" />
+        tools:layout="@layout/fragment_sagrada_familia" />
 
     <fragment
         android:id="@+id/nav_otras_obras"
-        android:name="es.studium.gaudiapp.ui.slideshow.SlideshowFragment"
+        android:name="es.studium.gaudiapp.ui.otrasobras.OtrasObrasFragment"
         android:label="@string/menu_otras_obras"
-        tools:layout="@layout/fragment_slideshow" />
+        tools:layout="@layout/fragment_otras_obras" />
 
     <fragment
         android:id="@+id/nav_legado"
-        android:name="es.studium.gaudiapp.ui.settings.SettingsFragment"
+        android:name="es.studium.gaudiapp.ui.legado.LegadoFragment"
         android:label="@string/menu_legado"
-        tools:layout="@layout/fragment_settings" />
+        tools:layout="@layout/fragment_legado" />
 </navigation>

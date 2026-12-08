@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".ui.settings.SettingsFragment">
+    tools:context=".ui.vida.VidaFragment">
 
     <LinearLayout
         style="@style/ContenedorSeccion"
@@ -17,12 +17,12 @@
             style="@style/ImagenSeccion"
             android:layout_gravity="center_horizontal"
             android:layout_marginBottom="16dp"
-            android:contentDescription="@string/descripcion_imagen_legado"
-            android:src="@drawable/ic_legado" />
+            android:contentDescription="@string/descripcion_imagen_vida"
+            android:src="@drawable/ic_vida" />
 
         <TextView
             android:id="@+id/texto"
             style="@style/TextoSeccion"
-            android:text="@string/texto_legado" />
+            android:text="@string/texto_vida" />
     </LinearLayout>
 </ScrollView>

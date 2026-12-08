@@ -8,11 +8,11 @@
     <group android:translateY="-2">
         <!-- Cuatro torres -->
         <path
-            android:fillColor="#FFFFF3E6"
+            android:fillColor="@color/crema"
             android:pathData="M36,76 C36,56.2 39.3,46 40.5,40 C41.7,46 45,56.2 45,76 Z M44.75,76 C44.75,50.15 48.3,35 49.5,29 C50.7,35 54.25,50.15 54.25,76 Z M53.75,76 C53.75,50.15 57.3,35 58.5,29 C59.7,35 63.25,50.15 63.25,76 Z M63,76 C63,56.2 66.3,46 67.5,40 C68.7,46 72,56.2 72,76 Z" />
         <!-- Base con tres portadas (evenOdd recorta los arcos) -->
         <path
-            android:fillColor="#FFFFF3E6"
+            android:fillColor="@color/crema"
             android:fillType="evenOdd"
             android:pathData="M36,74 H72 V82 H36 Z M50,82 V78.5 Q54,74 58,78.5 V82 Z M40,82 V79.5 Q43,76.5 46,79.5 V82 Z M62,82 V79.5 Q65,76.5 68,79.5 V82 Z" />
         <!-- Ventanas -->

@@ -13,6 +13,12 @@
     <color name="turquesa_oscuro">#FF13666B</color>
     <color name="turquesa_claro">#FF7FD1D5</color>
 
+    <!-- Texto de las secciones: oscuro, porque el fondo es una ilustración clara -->
+    <color name="texto_seccion">#FF3B2F2A</color>
+
+    <!-- Silueta del icono de la app -->
+    <color name="crema">#FFFFF3E6</color>
+
     <!-- Neutros -->
     <color name="blanco">#FFFFFFFF</color>
     <color name="negro">#FF000000</color>

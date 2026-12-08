@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".ui.reflow.ReflowFragment">
+    tools:context=".ui.legado.LegadoFragment">
 
     <LinearLayout
         style="@style/ContenedorSeccion"
@@ -17,12 +17,12 @@
             style="@style/ImagenSeccion"
             android:layout_gravity="center_horizontal"
             android:layout_marginBottom="16dp"
-            android:contentDescription="@string/descripcion_imagen_sagrada_familia"
-            android:src="@drawable/ic_sagrada_familia" />
+            android:contentDescription="@string/descripcion_imagen_legado"
+            android:src="@drawable/ic_legado" />
 
         <TextView
             android:id="@+id/texto"
             style="@style/TextoSeccion"
-            android:text="@string/texto_sagrada_familia" />
+            android:text="@string/texto_legado" />
     </LinearLayout>
 </ScrollView>

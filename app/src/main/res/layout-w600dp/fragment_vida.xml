@@ -6,15 +6,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="horizontal"
-    tools:context=".ui.slideshow.SlideshowFragment">
+    tools:context=".ui.vida.VidaFragment">
 
     <ImageView
         android:id="@+id/imagen"
         style="@style/ImagenSeccion"
         android:layout_gravity="center_vertical"
         android:layout_marginEnd="24dp"
-        android:contentDescription="@string/descripcion_imagen_otras_obras"
-        android:src="@drawable/ic_otras_obras" />
+        android:contentDescription="@string/descripcion_imagen_vida"
+        android:src="@drawable/ic_vida" />
 
     <ScrollView
         android:layout_width="0dp"
@@ -24,6 +24,6 @@
         <TextView
             android:id="@+id/texto"
             style="@style/TextoSeccion"
-            android:text="@string/texto_otras_obras" />
+            android:text="@string/texto_vida" />
     </ScrollView>
 </LinearLayout>
